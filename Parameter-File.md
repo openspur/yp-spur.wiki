@@ -1,5 +1,1 @@
-# How to make parameter file?
-
-[Parameter File (ja)](../Parameter-File-(ja))
-
-(stub)
+Wiki pages of YP-Spur has been moved to https://github.com/openspur/yp-spur/blob/master/doc/README.md
